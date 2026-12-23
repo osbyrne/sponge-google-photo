@@ -7,6 +7,10 @@
     "dev:chrome": "wxt -b chrome",
     "build": "wxt build",
     "check": "svelte-check --tsconfig ./tsconfig.json",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
     "test": "bun scripts/test-browser.mjs",
     "zip": "wxt zip",
     "postinstall": "wxt prepare"

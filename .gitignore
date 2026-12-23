@@ -2,3 +2,5 @@
 .wxt/chrome-data/
 .DS_Store
 .output/
+.direnv/
+.pre-commit-config.yaml
